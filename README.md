@@ -10,9 +10,9 @@ doi:10.5281/zenodo.25037246. Part 2:
 [Logarithmic-Period Approximation in Tournament Quitting Games](https://github.com/tatashbar/tournament-quitting-games-logarithmic-period),
 doi:10.5281/zenodo.25039623. Part 3:
 [Game 201/2: Exact Nonexistence and the Unattained Zero-Regret Infimum](https://github.com/tatashbar/quitting-game-201-2-exact-nonexistence),
-doi:10.5281/zenodo.25059070. Three further parts are in preparation: a note on finite-horizon bounds for the
-regret, a paper on logarithmic periods and an exact equilibrium boundary in cyclic games, and a paper on
-approximate equilibria in fifteen four-player games. Each part can be read on its own. The current list of
+doi:10.5281/zenodo.25059070. Part 5:
+[Exact Nonexistence and Logarithmic Periods in Forked Quitting Games](https://github.com/tatashbar/quitting-games-forked-nonexistence),
+doi:10.5281/zenodo.25072200. Further parts are in preparation. Each part can be read on its own. The current list of
 parts, with a link to the repository of each (paper, programs and saved outputs), is at
 https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md (section Quitting games).
 
