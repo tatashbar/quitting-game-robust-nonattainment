@@ -1,0 +1,8 @@
+$ node cover_increase_F.js
+{
+  accepted: 329,
+  excluded: 94,
+  maxDepth: 19,
+  smallestExclusionMargin: '1/80',
+  thin: 'PASS'
+}

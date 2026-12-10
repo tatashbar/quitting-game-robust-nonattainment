@@ -1,0 +1,18 @@
+$ python3 check_family_forms.py
+margin (2/3)S3 - R - 1/6 at a=4/5,b=2: 43/30
+b0 at a=4/5: -2711/25
+b1 at a=4/5: -10546/5
+b2 at a=4/5: -2412/5
+dP1/dc at a=4/5,b=2: 1593/5
+b coefficient of P0 at a=4/5, c=2/3: -11/15
+line tau<0: (5/6)*k_d - 16 - 42 delta = 0.996666666666667
+line tau>0: (5/6)*k_d - 16 = 0.541666666666667  b-coefficient -0.628333333333333
+box tau<0: (5/6)*k_d - 16 - 42 delta = 1.24007222222222
+box tau>0: (5/6)*k_d - 16 = 1.19457222222222  b-coefficient -0.722833333333333
+c bound at b=1.64: 0.133235004916421
+line coefficient in (ii) at {1,2,3} -0.0728728285807932
+line b bound 1.63524590163934
+box coefficient in (ii) at {1,2,3} -0.0875818515240905
+box b bound 1.63533303003849
+S{0,2,3} base bracket: 1.13912363067293  theta-part factor: 2.07417840375587
+check_family_forms: 64 ok, 0 failed

@@ -1,0 +1,18 @@
+$ python3 check_payoff_table.py ../paper/game9668.tex payoffs_201_9668.json
+ok   fifteen rows, in the order of the indices 1..15
+ok   120 printed entries (raw and normalized) equal the file: mismatching rows 0
+ok   last row equals raw_never and normalized_never
+ok   normalized = raw - 1 everywhere
+ok   quitting alone: raw 1, normalized 0
+ok   raw entries between -3 and 5, both attained
+ok   normalized entries of absolute value at most 4
+ok   largest raw entry per player is 4,5,5,4
+ok   player 0: raw 4 with player 1, raw 1 alone
+ok   r_1({0}) < 0 and r_0({1}) < 0 (no orientation of the pair {0,1})
+ok   players 0 and 1 receive more than alone when {0,1,2} quits
+ok   normalized singleton vectors: determinant 153, not zero
+ok   raw singleton vectors: their differences have rank 3 (affine hull of dimension 3)
+ok   sign conditions of the closing cycle
+ok   r_1({0,1}) = r_1({0}) = -1
+ok   rewards when player 2 quits alone (3,-3,0,3), player 3 alone (2,4,-3,0)
+ALL OK

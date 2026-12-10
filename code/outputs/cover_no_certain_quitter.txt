@@ -1,0 +1,6 @@
+$ python3 cover_no_certain_quitter.py payoffs_201_9668.json
+certain=0 leaves=15 depth=6 boxes_by_gaining_player={1: 3, 2: 4, 3: 5, 'G': 3}
+certain=1 leaves=36 depth=8 boxes_by_gaining_player={0: 7, 2: 15, 3: 4, 'G': 10}
+certain=2 leaves=14 depth=6 boxes_by_gaining_player={0: 4, 1: 4, 3: 3, 'G': 3}
+certain=3 leaves=19 depth=9 boxes_by_gaining_player={0: 4, 1: 8, 2: 2, 'G': 5}
+PASS: for each player quitting with probability one, on every box some player (G: that player) gains more than 1/5 by changing its action, whatever the values after the date

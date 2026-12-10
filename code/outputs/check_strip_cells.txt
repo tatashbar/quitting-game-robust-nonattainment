@@ -1,0 +1,7 @@
+$ python3 check_strip_cells.py strip_cells.json
+entries of player 2 at {0,1,2} and at all four: .001 .001 | cells: 561
+all PASS with 205 tests: True | adjacent: True | from -801/1000000 to 321/1000000 | widths: {Fraction(1, 500000)}
+smallest margin: 1.4735122888405259e-06 {0,3} stretch q1 3 ['0.000319000000', '0.000321000000', '0.000320000000']
+survival range: 0.06542870435260909 0.06547061184921209
+det range: 333.0822189647187 650.1879769593731
+Krawczyk max abs: 4.775942087851033e-07

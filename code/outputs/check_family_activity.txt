@@ -1,0 +1,4 @@
+$ python3 check_family_activity.py
+max of (1-a)(1+5a): 9/5
+check_family_activity, exact part: 46 ok, 0 failed
+guard systems: 546187 samples, 0 solutions found, largest min-slack per unit -0.10841

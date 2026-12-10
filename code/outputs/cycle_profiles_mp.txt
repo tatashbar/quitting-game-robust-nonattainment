@@ -1,0 +1,100 @@
+$ python3 cycle_profiles_mp.py
+root b = 0.00322337295643428846997647576943424720928127537
+root d = 0.0030554058687978601552799545316918423472281767
+distance from the centres of the program: 3.0476e-57 3.7637e-57
+residual F: -5.5621e-69 3.0246e-69
+H = 0.00069391740465315226041556685287  C = 1.8880891149144536266385926598
+alpha (odds of player 0, latest date of the backward sequence) = 0.0042025970051254819509
+gamma (odds of player 3, latest date) = 0.00041769965377857393474
+p (player 2 alone) = 0.36169639463120292338  U (mass of the stretch) = 0.38626323508578199184
+values after the 14th date: ['1.57819561504695', '-0.0986044791731728', '0.0', '1.08508918389361']
+values at the start of the stretch: ['0.772526470171564', '1.54547882296618', '0.0', '0.0']
+rho, sigma: 0.5 0.6666666666666666666666666666666666666666666666666666666666666666666667  coefficients: {1: (mpf('2.0'), mpf('-12.00000000000000000000000000000000000000000000000000000000000000000000014'), mpf('-6.00000000000000000000000000000000000000000000000000000000000000000000029')), 2: (mpf('-6.0'), mpf('9.000000000000000000000000000000000000000000000000000000000000000000000145'), mpf('2.173362978918410968202188629813070027363807487553393165499827573584520343e-70'))}
+max difference generic solver / formula of Appendix B: 2.6412e-71
+
+14 dates with support {0,1,3}: probabilities (s,t,u), value of player 2 minus its quit payoff, L, M, radicand
+ 1  s=0.001979161596 t=0.003213016207 u=0.003046098801  guard2=1.8829553
+ 2  s=0.007211821592 t=4.84269542e-6 u=0.0005575273292  guard2=1.906739 L=14.077125 M=-0.1009496 L^2+44M=193.72366
+ 3  s=0.007755959273 t=0.003388739446 u=0.003383725258  guard2=1.8975183 L=14.188617 M=-0.10938463 L^2+44M=196.50393
+ 4  s=0.01296594333 t=0.00310018983 u=0.003177486215  guard2=1.9123493 L=14.217261 M=-0.18249093 L^2+44M=194.10092
+ 5  s=0.01713452047 t=0.006226051568 u=0.005598529013  guard2=1.9142454 L=14.33555 M=-0.24240326 L^2+44M=194.84224
+ 6  s=0.02462523701 t=0.008526191591 u=0.0070686633  guard2=1.9282713 L=14.437571 M=-0.34885818 L^2+44M=193.09369
+ 7  s=0.0331399045 t=0.01351953185 u=0.0102067257  guard2=1.9381088 L=14.601461 M=-0.47181025 L^2+44M=192.44302
+ 8  s=0.04492073994 t=0.01984219732 u=0.01348619134  guard2=1.9546952 L=14.780225 M=-0.64174203 L^2+44M=190.21839
+ 9  s=0.0590826692 t=0.02999447849 u=0.01824406209  guard2=1.9693508 L=15.005891 M=-0.8481897 L^2+44M=187.85641
+10  s=0.07681282088 t=0.04470137669 u=0.02381267314  guard2=1.9844564 L=15.243926 M=-1.1060267 L^2+44M=183.71212
+11  s=0.09750717567 t=0.06758033482 u=0.03087044373  guard2=1.9890484 L=15.480038 M=-1.4048306 L^2+44M=177.81902
+12  s=0.1210760276 t=0.1033200653 u=0.03866782089  guard2=1.9688272 L=15.623586 M=-1.7303882 L^2+44M=167.95935
+13  s=0.1445473686 t=0.1627757669 u=0.04584811448  guard2=1.8783789 L=15.479272 M=-2.0076547 L^2+44M=151.27106
+14  s=0.1567244125 t=0.2699512323 u=0.04316321288  guard2=1.5980525 L=14.407922 M=-1.9878852 L^2+44M=120.12127
+all indifference identities and bounds at the 14 dates: True
+smallest probability at the 14 dates: 4.84269542e-6
+
+date of player 2: value minus quit payoff for players 0,1,3: ['0.8548028258', '0.6247883101', '2.531874762']  (text: x0-2p, x1+2p, x3+4p): 0.8548028258 0.6247883101 2.531874762
+values after it: ['0.772526470172', '1.54547882297', '0.0', '0.0']  formula: ['0.772526470172', '1.54547882297', '0.0', '0.0']
+
+backward sequence, dates k=0 (latest) ...: odds (a,g), value-minus-quit of players 1 and 2
+k= 0 a=0.004202597 g=0.00041769965 guard1=0.004897411 guard2=1.8946486
+k= 1 a=0.0020925045 g=0.00027835017 guard1=0.0020910397 guard2=1.8918337
+k= 2 a=0.0010440676 g=0.00018551514 guard1=0.00092662911 guard2=1.8902737
+k= 3 a=0.00052148931 g=0.00012365382 guard1=0.00050069377 guard2=1.8893903
+k=23 a=4.968128e-10 g=3.7172463e-8 guard1=0.00069354673 guard2=1.8880894
+k=24 a=2.484064e-10 g=2.4781641e-8 guard1=0.00069367012 guard2=1.8880893
+closed forms agree with the honest identity on 60 dates; smallest guards: 0.00039116978 1.8880891
+value before date k tends to (0,H,C,0): difference at k=59: 1.3613e-13 1.6638e-13
+
+survival of one period (N=60, fine mesh): 0.0575823397254
+opponents' survival per period, players 0..3: ['0.13599004', '0.12888504', '0.090211522', '0.12075255']
+(1-p)(1-U) = 0.39175039  1-U = 0.61373676  1-p = 0.63830361
+stretch: start ['0.7725264702', '1.545478823', '0.0', '0.0']  end ['0.0', '0.0006939174047', '1.888089115', '0.0']
+base eps=0.5 N=7 mesh=6 period=28 (23+9log=29.2383) | identity (a) residual 1.0e-58, largest quit surplus 0.15 (eta=0.25)
+     mismatch mu_N=0.000285673 (0.41*0.7^N=0.0337653) q=0.136 | regret all dates 0.14988125 (date 21, player 2), date 1 0.022033692 | bound 0.25066128 | <= eps: True, period ok: True
+base eps=0.1 N=11 mesh=12 period=38 (23+9log=43.7233) | identity (a) residual 9.3e-59, largest quit surplus 0.03 (eta=0.05)
+     mismatch mu_N=6.62014e-5 (0.41*0.7^N=0.00810704) q=0.135992 | regret all dates 0.029972481 (date 25, player 2), date 1 0.0044056563 | bound 0.050153243 | <= eps: True, period ok: True
+base eps=0.01 N=18 mesh=24 period=57 (23+9log=64.4465) | identity (a) residual 9.36e-59, largest quit surplus 0.003 (eta=0.005)
+     mismatch mu_N=4.10405e-6 (0.41*0.7^N=0.00066765) q=0.13599 | regret all dates 0.002998294 (date 32, player 2), date 1 0.00044071159 | bound 0.0050095 | <= eps: True, period ok: True
+base eps=0.001 N=24 mesh=37 period=76 (23+9log=85.1698) | identity (a) residual 9.76e-59, largest quit surplus 0.0003 (eta=0.0005)
+     mismatch mu_N=3.62852e-7 (0.41*0.7^N=7.85483e-5) q=0.13599 | regret all dates 0.00029984917 (date 38, player 2), date 1 4.4074029e-5 | bound 0.00050083993 | <= eps: True, period ok: True
+base eps=1.0e-6 N=44 mesh=75 period=134 (23+9log=147.34) | identity (a) residual 9.88e-59, largest quit surplus 3.0e-7 (eta=5.0e-7)
+     mismatch mu_N=1.09286e-10 (0.41*0.7^N=6.26755e-8) q=0.13599 | regret all dates 2.9995457e-7 (date 58, player 2), date 1 4.4089518e-8 | bound 5.0025297e-7 | <= eps: True, period ok: True
+base eps=1.0e-9 N=63 mesh=113 period=191 (23+9log=209.509) | identity (a) residual 1.0e-58, largest quit surplus 3.0e-10 (eta=5.0e-10)
+     mismatch mu_N=4.92982e-14 (0.41*0.7^N=7.14431e-11) q=0.13599 | regret all dates 2.9997951e-10 (date 77, player 2), date 1 4.4093184e-11 | bound 5.0011411e-10 | <= eps: True, period ok: True
+base eps=1.0e-12 N=82 mesh=151 period=248 (23+9log=271.679) | identity (a) residual 1.01e-58, largest quit surplus 3.0e-13 (eta=5.0e-13)
+     mismatch mu_N=2.22381e-17 (0.41*0.7^N=8.14373e-14) q=0.13599 | regret all dates 2.9999076e-13 (date 96, player 2), date 1 4.4094837e-14 | bound 5.0005148e-13 | <= eps: True, period ok: True
+
+N=1 eta=0.001 c=(1-U)/3: period 49 regret 0.0020362324 (date 16 player 3) bound 0.010688683 ok True
+N=5 eta=1.0e-9 c=(1-U)/3: period 127 regret 0.000133637 (date 19 player 2) bound 0.0011947513 ok True
+N=12 eta=1.0e-9 c=(1-U)/3: period 134 regret 1.1621861e-5 (date 26 player 2) bound 0.00010390788 ok True
+N=30 eta=1.0e-6 c=(1-U)/3: period 115 regret 6.0047836e-7 (date 44 player 2) bound 1.0738306e-6 ok True
+
+radius 1e-9 trial 0: H=0.000693917393145 C=1.88808911517 p=0.3616963946 U=0.3862632352 smallest guard of player 2 at the 14 dates 1.59805
+   perturbed eps=0.01 N=18 mesh=24 period=57 (23+9log=64.4465) | identity (a) residual 2.95e-58, largest quit surplus 0.003 (eta=0.005)
+     mismatch mu_N=4.10405e-6 (0.41*0.7^N=0.00066765) q=0.13599 | regret all dates 0.002998294 (date 32, player 2), date 1 0.00044071159 | bound 0.0050095 | <= eps: True, period ok: True
+   perturbed eps=1.0e-6 N=44 mesh=75 period=134 (23+9log=147.34) | identity (a) residual 3.12e-58, largest quit surplus 3.0e-7 (eta=5.0e-7)
+     mismatch mu_N=1.09286e-10 (0.41*0.7^N=6.26755e-8) q=0.13599 | regret all dates 2.9995457e-7 (date 58, player 2), date 1 4.4089518e-8 | bound 5.0025297e-7 | <= eps: True, period ok: True
+radius 1e-9 trial 1: H=0.000693917398957 C=1.88808911483 p=0.3616963946 U=0.3862632351 smallest guard of player 2 at the 14 dates 1.59805
+   perturbed eps=0.01 N=18 mesh=24 period=57 (23+9log=64.4465) | identity (a) residual 9.54e-59, largest quit surplus 0.003 (eta=0.005)
+     mismatch mu_N=4.10405e-6 (0.41*0.7^N=0.00066765) q=0.13599 | regret all dates 0.002998294 (date 32, player 2), date 1 0.00044071159 | bound 0.0050095 | <= eps: True, period ok: True
+   perturbed eps=1.0e-6 N=44 mesh=75 period=134 (23+9log=147.34) | identity (a) residual 1.01e-58, largest quit surplus 3.0e-7 (eta=5.0e-7)
+     mismatch mu_N=1.09286e-10 (0.41*0.7^N=6.26755e-8) q=0.13599 | regret all dates 2.9995457e-7 (date 58, player 2), date 1 4.4089518e-8 | bound 5.0025297e-7 | <= eps: True, period ok: True
+radius 1e-6 trial 0: H=0.000693911584113 C=1.88808884029 p=0.361696264 U=0.3862632225 smallest guard of player 2 at the 14 dates 1.59805
+   perturbed eps=0.01 N=18 mesh=24 period=57 (23+9log=64.4465) | identity (a) residual 1.57e-53, largest quit surplus 0.003 (eta=0.005)
+     mismatch mu_N=4.10405e-6 (0.41*0.7^N=0.00066765) q=0.13599 | regret all dates 0.0029982932 (date 32, player 2), date 1 0.00044071162 | bound 0.0050095 | <= eps: True, period ok: True
+   perturbed eps=1.0e-6 N=44 mesh=75 period=134 (23+9log=147.34) | identity (a) residual 1.66e-53, largest quit surplus 3.0e-7 (eta=5.0e-7)
+     mismatch mu_N=1.09285e-10 (0.41*0.7^N=6.26755e-8) q=0.13599 | regret all dates 2.999545e-7 (date 58, player 2), date 1 4.4089522e-8 | bound 5.0025297e-7 | <= eps: True, period ok: True
+radius 1e-6 trial 1: H=0.000693930290471 C=1.88808945365 p=0.3616964782 U=0.3862632489 smallest guard of player 2 at the 14 dates 1.59805
+   perturbed eps=0.01 N=18 mesh=24 period=57 (23+9log=64.4465) | identity (a) residual 4.03e-58, largest quit surplus 0.003 (eta=0.005)
+     mismatch mu_N=4.10407e-6 (0.41*0.7^N=0.00066765) q=0.13599 | regret all dates 0.0029982937 (date 32, player 2), date 1 0.00044071167 | bound 0.0050095 | <= eps: True, period ok: True
+   perturbed eps=1.0e-6 N=44 mesh=75 period=134 (23+9log=147.34) | identity (a) residual 4.26e-58, largest quit surplus 3.0e-7 (eta=5.0e-7)
+     mismatch mu_N=1.09286e-10 (0.41*0.7^N=6.26755e-8) q=0.13599 | regret all dates 2.9995454e-7 (date 58, player 2), date 1 4.4089527e-8 | bound 5.0025297e-7 | <= eps: True, period ok: True
+radius 1e-4 trial 0: H=0.000693551138144 C=1.88808406809 p=0.3617044604 U=0.3862624874 smallest guard of player 2 at the 14 dates 1.59811
+   perturbed eps=0.01 N=18 mesh=24 period=57 (23+9log=64.4465) | identity (a) residual 4.18e-59, largest quit surplus 0.003 (eta=0.005)
+     mismatch mu_N=4.1041e-6 (0.41*0.7^N=0.00066765) q=0.135982 | regret all dates 0.0029982964 (date 32, player 2), date 1 0.00044065982 | bound 0.0050095 | <= eps: True, period ok: True
+   perturbed eps=1.0e-6 N=44 mesh=75 period=134 (23+9log=147.34) | identity (a) residual 4.41e-59, largest quit surplus 3.0e-7 (eta=5.0e-7)
+     mismatch mu_N=1.09258e-10 (0.41*0.7^N=6.26755e-8) q=0.135982 | regret all dates 2.9995482e-7 (date 58, player 2), date 1 4.4084341e-8 | bound 5.0025291e-7 | <= eps: True, period ok: True
+radius 1e-4 trial 1: H=0.000695602243687 C=1.88817883286 p=0.361703232 U=0.3862757067 smallest guard of player 2 at the 14 dates 1.59814
+   perturbed eps=0.01 N=18 mesh=24 period=57 (23+9log=64.4465) | identity (a) residual 1.52e-59, largest quit surplus 0.00299991 (eta=0.005)
+     mismatch mu_N=4.10756e-6 (0.41*0.7^N=0.00066765) q=0.135974 | regret all dates 0.0029982044 (date 32, player 2), date 1 0.00044061885 | bound 0.005009508 | <= eps: True, period ok: True
+   perturbed eps=1.0e-6 N=44 mesh=75 period=134 (23+9log=147.34) | identity (a) residual 1.6e-59, largest quit surplus 2.99991e-7 (eta=5.0e-7)
+     mismatch mu_N=1.09425e-10 (0.41*0.7^N=6.26755e-8) q=0.135974 | regret all dates 2.9994569e-7 (date 58, player 2), date 1 4.4080254e-8 | bound 5.0025329e-7 | <= eps: True, period ok: True
+ALL OK

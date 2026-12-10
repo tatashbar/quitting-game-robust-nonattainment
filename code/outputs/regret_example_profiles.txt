@@ -1,0 +1,4 @@
+$ python3 regret_example_profiles.py example_period52.json example_period79.json example_period107.json
+{"epsilon": "1/1000", "period": 52, "all_phase_regret_upper": "0.000223261993668812", "start_regret_upper": "0.000038557236255397", "worst_phase": 37, "worst_player": 2, "verified": "strictly below requested epsilon by exact rational comparison"}
+{"epsilon": "1/1000000", "period": 79, "all_phase_regret_upper": "0.000000223228317749", "start_regret_upper": "0.000000038551388731", "worst_phase": 54, "worst_player": 2, "verified": "strictly below requested epsilon by exact rational comparison"}
+{"epsilon": "1/1000000000", "period": 107, "all_phase_regret_upper": "0.000000000223201757", "start_regret_upper": "0.000000000038546802", "worst_phase": 71, "worst_player": 2, "verified": "strictly below requested epsilon by exact rational comparison"}

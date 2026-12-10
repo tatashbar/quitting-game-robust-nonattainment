@@ -1,0 +1,7 @@
+$ python3 check_escape_game.py payoffs_201_9668.json
+First encoding (raw payoffs)
+U = [4, 5, 5, 4]
+{'unsat': 80}
+Second encoding (normalized payoffs)
+U (raw) = [4, 5, 5, 4]  box in normalized coordinates: 0 < x_i <= [3, 4, 4, 3]
+{'unsat': 80}

@@ -1,0 +1,12 @@
+$ python3 check_family_successors.py
+E1+ <= 0.022466 a + 0.023612 c + 0.0090817 T
+case 1: rhs <= 1.3520 c + 0.072000 T  (lhs >= 4c + 7/32 T)
+case 2: E1 <= 0.048640 a, a < 0.44858 a
+P1 <= -20.8334
+tau>0: P <= [16.000, -0.62833, -5.8544, -19.729]  tau<0: [16.000, -0.56533, -6.5056, -20.737]
+{0,2,3}: d coefficient -40.226 c coefficient -12.685
+minima of the quadratics: 31/25 95/39
+d/b <= 1.06250  b <= 0.14423  c/b <= 0.023292
+check_family_successors, exact part: 53 ok, 0 failed
+control F gain: 36180 admissible samples, smallest gain/sigma 0.6217 (claimed >= 0.06)
+control full support: 134235 samples, max L(X)/sigma -0.0090, max P/sigma -19.4337 (both must be < 0)

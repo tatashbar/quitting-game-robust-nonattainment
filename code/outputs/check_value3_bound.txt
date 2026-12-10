@@ -1,0 +1,2 @@
+$ python3 check_value3_bound.py
+PASS: 32 exact checks for the bound Y_3 > -1/6: polynomial identity on a grid of 27 points, values at M = 1/6, signs of coefficients

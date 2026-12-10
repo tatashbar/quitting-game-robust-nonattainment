@@ -1,0 +1,10 @@
+$ python3 check_family_values.py payoffs_201_9668.json
+ratios at 4/5: 0.929122606458988 1.43178571428571
+dN coefficients: {(2, 2): M*e3 - M*f3 + 3*e3 + 2*f3, (2, 1): M*e3 - M*f3 + e3 + f3, (1, 2): M*e3 - M*f3 + 2*e3 - f3, (1, 1): M*e3}
+b^2: (43*a**2 - 12*a + 29)/6  b: -31*a**2/6 + 67*a/36 + 409/36  1: -10*a**2/3 + 13*a/36 + 19/36
+c2 - (29/6 - 2a) = 43*a**2/6
+c1 - (409/36 - 31/6 a^2) = 67*a/36
+c0: -10*a**2/3 + 13*a/36 + 19/36  c0(4/9) = 29/972
+perturbation of N at M=1/6 is at most a*b times 139/6000 = 0.0231666666666667
+denominator bound 125.674370370370
+check_family_values: 468 ok, 0 failed
