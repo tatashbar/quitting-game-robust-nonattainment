@@ -12,7 +12,11 @@ doi:10.5281/zenodo.25039623. Part 3:
 [Game 201/2: Exact Nonexistence and the Unattained Zero-Regret Infimum](https://github.com/tatashbar/quitting-game-201-2-exact-nonexistence),
 doi:10.5281/zenodo.25059070. Part 5:
 [Exact Nonexistence and Logarithmic Periods in Forked Quitting Games](https://github.com/tatashbar/quitting-games-forked-nonexistence),
-doi:10.5281/zenodo.25072200. Further parts are in preparation. Each part can be read on its own. The current list of
+doi:10.5281/zenodo.25072200. Part 6:
+[Public-State Complexity of Targeted Equilibria in Quitting Games](https://github.com/tatashbar/quitting-games-public-state-complexity),
+doi:10.5281/zenodo.25077892. Part 7:
+[Private Memory Tradeoffs in Quitting Games](https://github.com/tatashbar/quitting-games-private-memory),
+doi:10.5281/zenodo.25078036. Further parts are in preparation. Each part can be read on its own. The current list of
 parts, with a link to the repository of each (paper, programs and saved outputs), is at
 https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md (section Quitting games).
 
