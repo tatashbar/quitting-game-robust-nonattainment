@@ -1,8 +1,13 @@
 # Robust Nonattainment of Nash Equilibrium in a Four-Player Quitting Game
 
-Tohid Atashbar. Version v1.0, 10 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.1, 14 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25067942 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25067943 .
+
+Changes from version 1.0. The passages on the existence of approximate equilibria, in the abstract (one changed
+sentence) and in Sections 1, 2 and 7 of the paper, now mention a theorem of Schiffner (2026), which gives
+approximate equilibria in every quitting game. The reference list has three new entries. No theorem, proof,
+number or program was changed.
 
 Series. This paper is Part 4 of a series on undiscounted quitting games. Part 1:
 [A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate),
@@ -96,7 +101,7 @@ proofs are computer-assisted: for the first result two covers by boxes in exact 
 for the second the location of a zero of a map in two unknowns and
 finitely many strict inequalities at it, in interval arithmetic with integer endpoints and outward rounding;
 these cannot be checked by hand. The existence of approximate equilibria of the base game is not the
-contribution: subject to a finite verification described in the paper, which rests on the output of a solver,
+contribution: it follows from a later theorem of Schiffner (2026), and, subject to a finite verification described in the paper, which rests on the output of a solver,
 the base game is an escape game in the sense of Simon (2007), for which approximate equilibria are known to
 exist. What is proved is the explicit periodic profile, the logarithmic bound on its period, the bound on its
 regret at every phase, and their persistence. The constants 23 and 9 are not sharp, no lower bound on the
