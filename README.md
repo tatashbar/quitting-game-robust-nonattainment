@@ -2,7 +2,7 @@
 
 Tohid Atashbar. Version v1.1, 14 December 2026. Not yet peer reviewed.
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25067942 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25067943 .
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25067942 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25204726 . Version 1.0: https://doi.org/10.5281/zenodo.25067943 .
 
 Changes from version 1.0. The passages on the existence of approximate equilibria, in the abstract (one changed
 sentence) and in Sections 1, 2 and 7 of the paper, now mention a theorem of Schiffner (2026), which gives
